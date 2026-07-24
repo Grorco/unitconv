@@ -52,8 +52,6 @@ int main()
         // Do the maths and show results---------------------------------------
         double temp {convert_to_mm(units, convertFrom)};
         
-        std::cout << temp << "\n";
-
         std::cout << units << " " << get_unit(convertFrom) << "(s) is equal to "
             << convert_mm_to_unit(temp, convertTo) << " "
             << get_unit(convertTo) << "(s)\n";
